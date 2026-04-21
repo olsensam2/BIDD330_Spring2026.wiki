@@ -31,3 +31,4 @@ Similar to Power BI, Tableau has its own language used for generating measures a
 
 
 ## Summary
+This module gave us an introduction to Tableau. We looked at the many similarities between this tool and Power BI - data connections, data modeling, dashboard capabilities. We also explored the slight variation in verbiage when it comes to working with each tool. I'm looking forward to further unlocking the capabilities of these powerful tools for use in a full business intelligence solution. 
