@@ -3,10 +3,10 @@
 This week we were introduced to the popular Data Visualization tool - Tableau. Building on to our foundation in Power BI, we explored the similarities and differences between the two tools. The focus of the lesson and the homework is to get comfortable connecting to the class server and performing the necessary joins to build our data model. We had prior training in SQL Server and SSAS to build out our star schemas and make our joins. It's rewarding to apply this knowledge towards different tools. Another objective of the assignment was to review a blog a post relating to the world of data visualization. I selected the BLOG X from X. This one caught my eye as an effective story told with Data.
 
 ## Blog Post Review
-Source: Storytellingwithdata.com/blog\n
-Title of Post: be careful using questions as slide title\n
-Author: Simon Rowe
-Last Update to blog: March 3, 2026
+Source: Storytellingwithdata.com/blog\
+Title of Post: be careful using questions as slide title\
+Author: Simon Rowe\
+Last Update to blog: March 3, 2026\
 link:  https://www.storytellingwithdata.com/blog/be-careful-using-questions-as-slide-titles
 
 This blog was really informative and relevant to me as I dive into the world of Tableau and Data Visualization. There is such an art to designing compelling and visually appealing dashboards and this blog post highlighted some key considerations for that process. Specifically, this post focuses on slide titles. The author outlines traps to avoid when crafting your titles. I found much of Rowe's advice profound yet simple: Focus on the core takeaway - don't lead your audience toward unambiguous conclusions. 
@@ -22,6 +22,8 @@ Avoid posing questions as slide titles when possible. This can feel engaging for
 
 ***
 Create an active takeaway title. Explicitly state the key message you want your audience to receive. While it doesn't leave too much mystery for your audience, it keeps their attention focused on the key outcome as long as the slide is being presented. Narrow the scope of their focus so they don't stray towards independent inaccurate conclusions. 
+
+***
 
 ## AI Coding Language Converter
 Similar to Power BI, Tableau has its own language used for generating measures and performing calculations on the connected tables. This language is called 'Tableau Calculation Language'. This week we used our preferred AI tool to convert familiar SQL code into Tableau's language. Below are 3 examples of my prompts to Chat GPT. I was looking for the Tableau equivalent of a SQL row count query on 3 separate tables:
