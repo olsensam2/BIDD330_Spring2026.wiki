@@ -3,8 +3,8 @@
 This week we were introduced to the popular Data Visualization tool - Tableau. Building on to our foundation in Power BI, we explored the similarities and differences between the two tools. The focus of the lesson and the homework is to get comfortable connecting to the class server and performing the necessary joins to build our data model. We had prior training in SQL Server and SSAS to build out our star schemas and make our joins. It's rewarding to apply this knowledge towards different tools. Another objective of the assignment was to review a blog a post relating to the world of data visualization. I selected the BLOG X from X. This one caught my eye as an effective story told with Data.
 
 ## Blog Post Review
-Source: Storytellingwithdata.com/blog
-Title of Post: be careful using questions as slide title
+Source: Storytellingwithdata.com/blog\n
+Title of Post: be careful using questions as slide title\n
 Author: Simon Rowe
 Last Update to blog: March 3, 2026
 link:  https://www.storytellingwithdata.com/blog/be-careful-using-questions-as-slide-titles
