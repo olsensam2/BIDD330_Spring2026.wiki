@@ -13,9 +13,15 @@ This blog was really informative and relevant to me as I dive into the world of 
 
 Here were my key takeaways from the post:
 
-> Avoid purely descriptive statements as your title when possible. Often times this wastes space when instead we can direct our audience towards a more meaningful insight. Try to narrow the scope of focus so your audience doesn't have to search for their own clues in the chart.
-> Avoid posing questions as slide titles when possible. This can feel engaging for the audience, but more often than not it invites the audience to search for the answers on their own instead of focusing on the presentation. As a presenter, you want to craft takeaways that are meaningful and unambiguous. A question in the title can unintentionally signal uncertainty. Make it clear what your findings are by crafting a more direct slide title. 
-> Create an active takeaway title. Explicitly state the key message you want your audience to receive. While it doesn't leave too much mystery for your audience, it keeps their attention focused on the key outcome as long as the slide is being presented. Narrow the scope of their focus so they don't stray towards independent inaccurate conclusions. 
+
+***
+Avoid purely descriptive statements as your title when possible. Often times this wastes space when instead we can direct our audience towards a more meaningful insight. Try to narrow the scope of focus so your audience doesn't have to search for their own clues in the chart.
+
+***
+Avoid posing questions as slide titles when possible. This can feel engaging for the audience, but more often than not it invites the audience to search for the answers on their own instead of focusing on the presentation. As a presenter, you want to craft takeaways that are meaningful and unambiguous. A question in the title can unintentionally signal uncertainty. Make it clear what your findings are by crafting a more direct slide title. 
+
+***
+Create an active takeaway title. Explicitly state the key message you want your audience to receive. While it doesn't leave too much mystery for your audience, it keeps their attention focused on the key outcome as long as the slide is being presented. Narrow the scope of their focus so they don't stray towards independent inaccurate conclusions. 
 
 ## AI Coding Language Converter
 Similar to Power BI, Tableau has its own language used for generating measures and performing calculations on the connected tables. This language is called 'Tableau Calculation Language'. This week we used our preferred AI tool to convert familiar SQL code into Tableau's language. Below are 3 examples of my prompts to Chat GPT. I was looking for the Tableau equivalent of a SQL row count query on 3 separate tables:
