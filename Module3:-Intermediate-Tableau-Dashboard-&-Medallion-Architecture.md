@@ -4,18 +4,41 @@ This week we explored some more advanced tableau topics in order to build upon o
 ***
 
 # Tableau Dashboard
+<img width="768" height="391" alt="TrendLineScreenshot" src="https://github.com/user-attachments/assets/82e094ab-3c6c-481a-98b9-a41afa062a6d" />
+
+<img width="768" height="394" alt="RollingAverageScreenshot" src="https://github.com/user-attachments/assets/7a8e78b9-59eb-4d4b-a89c-2c3f803510dc" />
+
+
 
 
 ***
 
 # Medallion Architecture
 ## Bronze Layer
-<img width="576" height="459" alt="bronze_layer_screenshot" src="https://github.com/user-attachments/assets/45f5eb11-8da3-4d27-9857-83c3044ecbae" />
+
+Bronze (Raw Layer)
+The Bronze layer is the landing zone for all data coming from source systems (APIs, SQL databases, CSVs).
+
+State: Raw and unprocessed.
+
+Purpose: To act as a "Source of Truth" that can be reprocessed if logic changes later.
+
+Structure: Often stored in its original format (e.g., JSON or Parquet) with additional metadata like "ingestion timestamp."
+<img width="576" height="459" alt="bronze_layer_screenshot" src="https://github.com/user-attachments/assets/45f5eb11-8da3-4d27-9857-83c3044ecbae" />\
 
 
 
 ## Silver Layer
-<img width="576" height="470" alt="silver_layer_screenshot" src="https://github.com/user-attachments/assets/cd1f336e-2de2-49ef-8aad-48cf028df136" />
+
+Silver (Enriched/Validated Layer)
+In the Silver layer, data is cleaned, filtered, and augmented.
+
+Processing: This is where you handle null values, enforce schemas, and join different tables together.
+
+COVID Example: If your raw COVID data has inconsistent date formats or missing country codes, the Silver layer standardizes those dates and fills in missing geographic information.
+
+Purpose: Provides a "clean" version of the data for data scientists and analysts to perform deeper ad-hoc exploration.
+<img width="576" height="470" alt="silver_layer_screenshot" src="https://github.com/user-attachments/assets/cd1f336e-2de2-49ef-8aad-48cf028df136" />\
 
 
 
