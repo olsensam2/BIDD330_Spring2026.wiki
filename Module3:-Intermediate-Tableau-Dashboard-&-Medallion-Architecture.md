@@ -1,5 +1,5 @@
 # Introduction
-
+This week we explored some more advanced tableau topics in order to build upon our visualizations made in Module 2. We looked at Table calculation functions & Level of Detail Expressions. Table calculation functions are crucial for performing key calculations to incorporate into your visualizations within Tableau. In addition to expanding our knowledge of tableau, we learned about the medallion architecture and how to apply the different layers to our final project. We were tasked with deploying a local SQL server database onto the UW azure cloud database. This manual data pipeline gave a firsthand look at processing the bronze layer of the medallion architecture.
 
 ***
 
