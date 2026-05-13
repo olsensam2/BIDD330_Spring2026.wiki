@@ -1,24 +1,24 @@
-# # Introduction
+# Introduction
 
 
 
 ***
 
-# # Power BI Report
-
-
-
-
-***
-
-# # Fabric 
+# Power BI Report
 
 
 
 
 ***
 
-# # AI Tool
+# Fabric 
+
+
+
+
+***
+
+# AI Tool
 
 
 
@@ -26,4 +26,4 @@
 
 ***
 
-# # Summary
+# Summary
