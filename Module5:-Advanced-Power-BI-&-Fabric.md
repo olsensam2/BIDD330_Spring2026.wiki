@@ -5,6 +5,15 @@
 ***
 
 # Power BI Report
+We created 2 visualizations which aren't overly complex, but display several key insights.
+
+**Trend line chart**\
+This chart pairs trend lines of confirmed covid cases & unemployment claims in the United States. The benefit of this chart type is the ability to make direct comparisons between these two metrics based on their trends over time. 
+
+**Worldwide death rate table**\
+A data table may not be as visually appealing as a chart, but it can serve as another very useful way to communicate insights. In this table, we filter down to only reflect the top 10 countries by confirmed cases. We then sort descending by death rate for those 10 countries. Data bars are added on the columns for confirmed cases & deaths. The data bars help add visual flair to the table and show comparative metrics to the viewer.
+
+
 
 <img width="750" height="450" alt="PowerBIReport Screenshot" src="https://github.com/user-attachments/assets/d70c1cd4-0b4f-4b47-a18c-9db126ffafc5" />
 
@@ -36,6 +45,7 @@ The image below is an example of a feature called a 'landing page' in fabric. I 
 ***
 
 # AI Tool
+This week, I used Microsoft's copilot to gather json code for a Power BI theme. I prompted for a Seattle Mariners theme so I could add their primary colors to my report. Copilot immediately returned the correct json code to upload to Power BI for custom theme design. This tool is incredibly useful - whenever I need a specific or unique color palette for my report I can simply prompt AI for that json code and load it right into my report. 
 
 <img width="750" height="450" alt="SeattleMarinersTheme Copilot prompt" src="https://github.com/user-attachments/assets/dbe07587-adb9-4a4c-bb22-7e1bef1bd8ac" />
 
