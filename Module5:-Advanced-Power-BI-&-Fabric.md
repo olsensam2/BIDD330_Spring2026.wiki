@@ -1,5 +1,5 @@
 # Introduction
-
+This week, we continued building out our Power BI reports to add 2 new visualizations & learned a few new formatting techniques. Once the new dashboard was complete, we published our reports to the class Fabric server. This gave us a chance to become familiar with Microsoft Fabric and its interface compared with Power BI. The two platforms are similar, in that Power BI is essentially one function within Fabric. Fabric is an extremely powerful tool in that it offers a single integrated environment for teams to collaborate on different stages of the data cycle. Additionally, we used microsoft's copilot to help generate JSON code for custom Power BI themes. 
 
 
 ***
@@ -55,3 +55,4 @@ This week, I used Microsoft's copilot to gather json code for a Power BI theme. 
 ***
 
 # Summary
+It's always satisfying to learn a new tool and immediately dive into it with a practical use case. The collaborative nature of Fabric is already reflecting in the way we can view each classmate's report & landing page. I'm excited to continue to get familiar with Fabric and the way it integrates with Power BI. 
