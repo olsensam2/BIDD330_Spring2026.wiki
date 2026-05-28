@@ -29,7 +29,7 @@ Below are some additional notes from my OneNote for this assignment. I've includ
 
 ***
 # Power BI Report
-
+The only objective for this week's report was to drill through 'United States' data on a new page. In image 6-4, You can see the 'drillthrough' setting appear after selecting a specific data point. Selecting to drill through on a specific country allows you to zoom in and display more granular data on a new page. Doing this on the same page would create a cluster. Image 6-5 reflects the new page where the drill through is assigned. The visualizations and aggregations on this page are filtered to only show 'United States' data. the back arrow button in the top right of our drill through page takes us back to the original page.\
 _image 6-4_
 <img width="750" height="450" alt="HW5_report_drillthrough_highlighted" src="https://github.com/user-attachments/assets/c352836d-7a31-4918-96fa-a03ab52ff064" />
 
