@@ -39,7 +39,7 @@ _image 6-5_
 
 ***
 # AI Tool
-
+This week we worked with Chat GPT to gather a workflow & scripts for interacting with Power BI from PowerShell. Below are my prompts to assist with downloading PowerShell & working with Power BI.
 
 _image 6-6_
 <img width="750" height="450" alt="installingAndUpdatingPowerShell" src="https://github.com/user-attachments/assets/c04da840-cf89-412a-82f7-a7b7d95698fd" />
